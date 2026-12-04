@@ -1,4 +1,4 @@
-# Dead or Alive 4 한글 패치
+# Xbox360 Dead or Alive 4 한글 패치
 
 Xbox 360용 『Dead or Alive 4』 일본판의 한국어 번역 패치입니다. 게임 내 해금 요소도 함께 개방했습니다.
 
